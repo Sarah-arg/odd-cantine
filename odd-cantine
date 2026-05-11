@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+
+<html lang="fr">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <title>ODD - Déchets Cantine</title>
+
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+  <h1>Suivi des déchets alimentaires</h1>
+
+  <p>Collège - 700 demi-pensionnaires</p>
+
+  <div class="card">
+
+    <h2>Déchets du jour</h2>
+
+    <label>Pain (kg)</label>
+
+    <input type="number" id="pain">
+
+    <label>Déchets alimentaires (kg)</label>
+
+    <input type="number" id="alimentaire">
+
+    <label>Serviettes papier (kg)</label>
+
+    <input type="number" id="papier">
+
+    <label>Emballages (kg)</label>
+
+    <input type="number" id="emballage">
+
+    <label>Fruits entamés (kg)</label>
+
+    <input type="number" id="fruit">
+
+    <button onclick="calculer()">
+
+      Calculer
+
+    </button>
+
+  </div>
+
+  <div class="resultat">
+
+    <h2>Résultats</h2>
+
+    <p id="total"></p>
+
+    <p id="moyenne"></p>
+
+  </div>
+
+<script src="script.js"></script>                                   
+
+</body>
+
+</html>
